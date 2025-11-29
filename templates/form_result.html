@@ -1,0 +1,33 @@
+<!-- Crear una página que emita los datos del usuario -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/css/style.css">
+    <title>Document</title>
+</head>
+<body class="form_result_body">
+    {% block content %}
+    <h2 class="form_result">¡Gracias por llenar nuestro formulario!, sus datos han sido guardados:</h2>
+    <ul class="list">
+      <li class="list__item">
+        <a>
+        <img class="item__img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHXTa4l6fFE1sj70lotHg1AxpLYcelfXHiqg&s">
+        <span>Nombre: {{name}}</span>
+        <span>Direccion: {{address}}</span>
+        <span>Correo: {{email}}</span>
+        <span>Fecha de solicitud de servicio: {{date}}</span></a>
+      </li>
+      <!-- Asignación #1 -->
+      <li class="list__item">
+        <a href="/">
+        <img class="form_result_item__img" src="../static/img/home.svg" alt="home">
+        <span>Volver al inicio</span></a>
+      </li>
+      {% endblock %}
+    
+    
+    
+</body>
+</html>
